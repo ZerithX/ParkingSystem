@@ -1,0 +1,234 @@
+[
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/mipmap-hdpi_ic_launcher_round.png.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/mipmap-hdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_ic_qr.png.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/ic_qr.png"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/mipmap-xxhdpi_ic_launcher.png.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/mipmap-xxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_bg_tab_unselected.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/bg_tab_unselected.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_ic_radio_unchecked.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/ic_radio_unchecked.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_bg_qr_pattern.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/bg_qr_pattern.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_corner_br.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/corner_br.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/layout_activity_active_ticket.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/layout/activity_active_ticket.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/layout_activity_main.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_map_placeholder.png.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/map_placeholder.png"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_bg_logo_letter.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/bg_logo_letter.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_bg_badge_in_progress.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/bg_badge_in_progress.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_bg_logo_splash.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/bg_logo_splash.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_ic_car.png.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/ic_car.png"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_bg_qr_white.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/bg_qr_white.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/mipmap-hdpi_ic_launcher.png.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/mipmap-hdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_corner_tl.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/corner_tl.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_ic_motor.png.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/ic_motor.png"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/layout_activity_scan_qr.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/layout/activity_scan_qr.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/layout_activity_payment.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/layout/activity_payment.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_bg_icon_motor.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/bg_icon_motor.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_bg_tab_selected.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/bg_tab_selected.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/layout_activity_splash.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/mipmap-xhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/mipmap-xhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_ic_check_circle.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/ic_check_circle.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_ic_ewallet.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/ic_ewallet.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_corner_tr.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/corner_tr.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_bg_button_primary.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/bg_button_primary.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/mipmap-xxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/mipmap-xxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_bg_payment_selected.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/bg_payment_selected.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/mipmap-xxxhdpi_ic_launcher.png.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/mipmap-xxxhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_bg_payment_unselected.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/bg_payment_unselected.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_bg_badge_available.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/bg_badge_available.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_qr.png.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/qr.png"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_bg_icon_car.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/bg_icon_car.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_ic_bell.png.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/ic_bell.png"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/mipmap-mdpi_ic_launcher.png.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/mipmap-mdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_bg_slot_available.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/bg_slot_available.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_bg_slot_occupied.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/bg_slot_occupied.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_bg_btn_outline.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/bg_btn_outline.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_bg_scan_area.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/bg_scan_area.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/mipmap-xxxhdpi_ic_launcher_round.png.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/mipmap-xxxhdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/layout_activity_detail_parking.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/layout/activity_detail_parking.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/mipmap-mdpi_ic_launcher_round.png.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/mipmap-mdpi/ic_launcher_round.png"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_bg_qr_container.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/bg_qr_container.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_ic_success_circle.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/ic_success_circle.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_ic_clock.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/ic_clock.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_bg_topbar.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/bg_topbar.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_bg_card_rounded.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/bg_card_rounded.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/mipmap-xhdpi_ic_launcher.png.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/mipmap-xhdpi/ic_launcher.png"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_bg_ticket_card.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/bg_ticket_card.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_corner_bl.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/corner_bl.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/layout_activity_payment_success.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/layout/activity_payment_success.xml"
+    },
+    {
+        "merged": "com.example.parkingupnvj.app-merged_res-4:/drawable_bg_slot_selected.xml.flat",
+        "source": "com.example.parkingupnvj.app-main-6:/drawable/bg_slot_selected.xml"
+    }
+]

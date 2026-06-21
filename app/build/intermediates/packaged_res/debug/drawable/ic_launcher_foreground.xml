@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Parking building shape -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M36,28 L72,28 Q76,28 76,32 L76,70 Q76,74 72,74 L60,74 L60,80 L48,80 L48,74 L36,74 Q32,74 32,70 L32,32 Q32,28 36,28 Z" />
+
+    <!-- Letter P drawn with paths -->
+    <!-- Vertical stroke of P -->
+    <path
+        android:fillColor="#1A3D7C"
+        android:pathData="M44,38 L50,38 L50,70 L44,70 Z" />
+
+    <!-- Top horizontal bar of P -->
+    <path
+        android:fillColor="#1A3D7C"
+        android:pathData="M50,38 L60,38 Q66,38 66,44 L66,56 Q66,62 60,62 L50,62 Z" />
+
+    <!-- Cutout inside P curve -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M50,44 L59,44 Q60,44 60,50 L60,50 Q60,56 59,56 L50,56 Z" />
+
+</vector>

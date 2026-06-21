@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Parking UPNVJ</string>
+    <string name="app_tagline">Smart Solution</string>
+
+    <!-- Main Activity -->
+    <string name="daftar_parkir">Daftar Parkir yang Tersedia</string>
+    <string name="available">Available</string>
+    <string name="occupied">Occupied</string>
+    <string name="scan_qr">Scan QR</string>
+    <string name="back_to_areas">← BACK TO AREAS</string>
+
+    <!-- Car Parking -->
+    <string name="car_parking">Car Parking</string>
+    <string name="motorcycle_parking">Motorcycle Parking</string>
+    <string name="lapangan_upn">Lapangan UPN &amp; Parkiran FK</string>
+    <string name="parkiran_kantin">Parkiran Kantin &amp; Parkiran Beska</string>
+
+    <!-- Detail -->
+    <string name="real_time_updates">Real-time updates active</string>
+    <string name="current_capacity">Current Capacity</string>
+    <string name="last_updated">Last updated: 2m ago</string>
+    <string name="free">Free</string>
+    <string name="slots">Slots</string>
+    <string name="kantin">Kantin</string>
+    <string name="beska">Beska</string>
+    <string name="lapangan">Lapangan</string>
+    <string name="parkiran_fk">Parkiran FK</string>
+
+    <!-- Slot labels -->
+    <string name="reminder">REMINDER</string>
+    <string name="tap_to_park">Tap to park</string>
+    <string name="space_taken">Space taken</string>
+
+    <!-- Scan QR -->
+    <string name="scan_qr_title">Scan QR</string>
+    <string name="point_camera">Point your camera at the QR code</string>
+
+    <!-- Active Ticket -->
+    <string name="active_ticket">Active Ticket</string>
+    <string name="gate_b">Gate B - Engineering Faculty</string>
+    <string name="report_issue">Report an Issue</string>
+    <string name="vehicle_type">VEHICLE TYPE</string>
+    <string name="id_no">ID NO.</string>
+    <string name="car">Car</string>
+    <string name="entry_time">Entry Time</string>
+    <string name="duration">Duration</string>
+    <string name="scan_exit">Scan this at the exit gate</string>
+    <string name="paperless">Paper-less parking voucher valid for today</string>
+    <string name="current_cost">● CURRENT COST</string>
+</resources>

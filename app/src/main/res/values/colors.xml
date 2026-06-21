@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary Colors - Parking UPNVJ Blue Theme -->
+    <color name="colorPrimary">#1A3D7C</color>
+    <color name="colorPrimaryDark">#122B59</color>
+    <color name="colorPrimaryLight">#2454A4</color>
+    <color name="colorAccent">#2454A4</color>
+
+    <!-- Background Colors -->
+    <color name="colorBackground">#F5F7FA</color>
+    <color name="colorSurface">#FFFFFF</color>
+    <color name="colorCardBackground">#FFFFFF</color>
+
+    <!-- Status Colors -->
+    <color name="colorAvailable">#27AE60</color>
+    <color name="colorAvailableBg">#E8F8F0</color>
+    <color name="colorOccupied">#E74C3C</color>
+    <color name="colorOccupiedBg">#FDECEA</color>
+    <color name="colorSlotEmpty">#D0D9E8</color>
+    <color name="colorSlotFull">#EBEBEB</color>
+
+    <!-- Text Colors -->
+    <color name="colorTextPrimary">#1A1A2E</color>
+    <color name="colorTextSecondary">#6B7A99</color>
+    <color name="colorTextWhite">#FFFFFF</color>
+    <color name="colorTextHint">#9BA5B8</color>
+
+    <!-- Slot Colors -->
+    <color name="colorSlotAvailableBorder">#27AE60</color>
+    <color name="colorSlotAvailableBg">#E8F8F0</color>
+    <color name="colorSlotOccupiedBg">#F5F5F5</color>
+
+    <!-- Orange for motorcycle -->
+    <color name="colorMotorcycle">#E67E22</color>
+    <color name="colorMotorcycleBg">#FEF0E3</color>
+
+    <!-- Cost color -->
+    <color name="colorCost">#E74C3C</color>
+
+    <!-- Divider -->
+    <color name="colorDivider">#E8ECF2</color>
+
+    <!-- Button -->
+    <color name="colorButtonPrimary">#1A3D7C</color>
+    <color name="colorButtonText">#FFFFFF</color>
+
+    <!-- Scan button -->
+    <color name="colorScanButton">#1A3D7C</color>
+</resources>

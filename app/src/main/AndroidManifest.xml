@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-feature android:name="android.hardware.camera" android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.ParkingUPNVJ">
+
+        <!-- Splash Screen (Mirza - Developer 1) -->
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true"
+            android:theme="@style/Theme.ParkingUPNVJ.Splash">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <!-- Main Activity (Mirza - Developer 1) -->
+        <activity
+            android:name=".MainActivity"
+            android:exported="false" />
+
+        <!-- Detail Parking Activity (Idan - Developer 2) -->
+        <activity
+            android:name=".DetailParkingActivity"
+            android:exported="false"
+            android:parentActivityName=".MainActivity" />
+
+        <!-- Scan QR Activity (Idan - Developer 2) -->
+        <activity
+            android:name=".ScanQRActivity"
+            android:exported="false"
+            android:parentActivityName=".DetailParkingActivity" />
+
+        <!-- Custom Capture Activity for Portrait Mode -->
+        <activity
+            android:name=".CaptureActivityPortrait"
+            android:screenOrientation="portrait"
+            android:stateNotNeeded="true"
+            android:theme="@style/zxing_CaptureTheme" />
+
+        <!-- Active Ticket Activity (Idan - Developer 2) -->
+        <activity
+            android:name=".ActiveTicketActivity"
+            android:exported="false"
+            android:parentActivityName=".ScanQRActivity" />
+
+        <!-- Payment Activity -->
+        <activity
+            android:name=".PaymentActivity"
+            android:exported="false"
+            android:parentActivityName=".ScanQRActivity" />
+
+        <!-- Payment Success Activity -->
+        <activity
+            android:name=".PaymentSuccessActivity"
+            android:exported="false"
+            android:parentActivityName=".PaymentActivity" />
+
+    </application>
+
+</manifest>
